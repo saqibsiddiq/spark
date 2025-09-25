@@ -289,6 +289,12 @@ app.use(bodyParser.json()); // Add JSON parser for API requests
 app.use(cookieParser()); // Use cookie-parser middleware
 
 // Routes
+
+// Serve login page at root
+app.get("/", (req, res) => {
+  res.render("login");
+});
+
 app.get("/login", (req, res) => {
   res.render("login");
 });

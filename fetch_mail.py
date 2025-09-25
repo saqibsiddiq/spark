@@ -9,8 +9,8 @@ from report_gen import run_phishing_detector
 # Gmail IMAP Configuration
 IMAP_SERVER = "imap.gmail.com"
 IMAP_PORT = 993
-EMAIL_ACCOUNT = "sujaldyavanapelli80@gmail.com"
-EMAIL_PASSWORD = "iigk svlo fehn clls"  # Use App Password, NOT your Gmail password
+EMAIL_ACCOUNT = "sddqsaqib@gmail.com"
+EMAIL_PASSWORD = "aefv guwk hvmq hsyy "  # Use App Password, NOT your Gmail password
 
 app = Flask(__name__)
 

@@ -11,13 +11,13 @@ from sklearn.preprocessing import LabelEncoder
 # 1. Load and Concatenate Datasets
 # ----------------------------
 # Load the first dataset
-df1 = pd.read_csv("/kaggle/input/phishing-dataset/Phishing_Email.csv")
+df1 = pd.read_csv("dataset/Phishing_Email.csv")
 # Drop the 'Unnamed: 0' column if it exists
 if 'Unnamed: 0' in df1.columns:
     df1 = df1.drop(columns=['Unnamed: 0'])
 
 # Load the second dataset
-df2 = pd.read_csv("/kaggle/input/phishing-dataset/Phishing_validation_emails.csv")
+df2 = pd.read_csv("dataset/Phishing_validation_emails.csv")
 
 # Concatenate the two datasets
 combined_df = pd.concat([df1, df2], ignore_index=True)

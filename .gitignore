@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pkl
+*.h5
+*.log
+*.sqlite3
+*.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files
+lstm_spam_model_50.h5
+lstm_tokenizer_50.pkl
+
+# VSCode
+.vscode/
+
+# Node modules
+node_modules/
+
+# Misc
+*.bak
+*.swp
+
+# Ignore frontend build artifacts
+frontend/dist/
+new_frontend/new-frontend/dist/
